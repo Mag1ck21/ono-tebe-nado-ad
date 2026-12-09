@@ -29,6 +29,10 @@ body {
   width: 148px;
 }
 
+.header__logo img {
+  display: block;
+}
+
 .address {
   display: flex;
   flex-direction: column;
@@ -97,7 +101,7 @@ body {
 
 .bet-button {
   border: 1px solid currentColor;
-  padding: 11px 31px;
+  padding: 12px 31px;
   color: inherit;
   font: inherit;
   text-transform: inherit;
